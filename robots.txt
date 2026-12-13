@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dteacher.eu.org/sitemap.xml
